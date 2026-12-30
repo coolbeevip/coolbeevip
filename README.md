@@ -1,6 +1,4 @@
-![Lei Zhang (@coolbeevip) — AI & Open Source Engineer](assets/profile.svg)
-
-**ASF Contributor** | Former PMC Member & Committer at Apache&nbsp;ServiceComb
+![Lei Zhang (@coolbeevip) — ASF Contributor | PMC Member & Committer at Apache ServiceComb](assets/profile.svg)
 
 ## [Git Assistant](https://gitassistant.pages.dev/)
 
@@ -10,7 +8,7 @@ Draft commit messages with AI and review team activity in IntelliJ&nbsp;IDEA.
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/24154-git-assistant?label=Downloads&style=flat-square)](https://plugins.jetbrains.com/plugin/24154-git-assistant)
 [Install&nbsp;from&nbsp;JetBrains&nbsp;Marketplace&nbsp;↗](https://plugins.jetbrains.com/plugin/24154-git-assistant)
 
-[![Git Assistant in IntelliJ IDEA showing daily commits by contributor](assets/gitassistant/screenshot.png)](https://gitassistant.pages.dev/)
+[![Git Assistant in IntelliJ IDEA showing daily commits by contributor](assets/gitassistant/screenshot.svg)](https://gitassistant.pages.dev/)
 
 ## [MuJoCo Skill](https://github.com/coolbeevip/mujoco-skills)
 
